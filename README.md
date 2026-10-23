@@ -1,2 +1,4 @@
-# Artificial_Intelligence_Course
-Artificial Intelligence Course Notes By Sir Qadir in University of Layyah
+### Artificial Intelligence
+
+
+Artificial Intelligence (AI) is a field of Computer Science that focuses on developing machines and computer systems capable of performing tasks that normally require human intelligence. These tasks include learning, reasoning, problem-solving, decision-making, understanding natural language, and recognizing images. In this course, students learn fundamental AI concepts such as intelligent agents, search algorithms (BFS, DFS, A\*, and Greedy Best-First Search), heuristic functions, local search, adversarial search, and knowledge representation. The course also introduces machine learning, neural networks, and real-world AI applications such as chatbots, recommendation systems, autonomous vehicles, and virtual assistants. Studying AI helps students understand how intelligent systems solve complex problems, make decisions, and learn from data, preparing them for careers in Artificial Intelligence, Machine Learning, and related fields.
