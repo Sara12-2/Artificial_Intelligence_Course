@@ -1,19 +1,19 @@
-# 🤖 Artificial Intelligence (AI)
+##  Artificial Intelligence (AI)
 
-Welcome to my **Artificial Intelligence (AI)** repository! 🧠
+Welcome to my **Artificial Intelligence (AI)** repository! 
 
 This repository contains my **5th-semester BS Computer Science study materials**, including lecture notes, assignments, important concepts, problem-solving techniques, and quiz preparation resources. It serves as a centralized collection of learning materials to help me understand the fundamental concepts and practical applications of Artificial Intelligence.
 
-## 🎯 Repository Objectives
+##  Repository Objectives
 
-- 📚 Organize lecture notes and course slides.
-- 📝 Maintain assignments and solved problems.
-- 🧠 Understand fundamental Artificial Intelligence concepts.
-- 🔍 Learn search algorithms and intelligent problem-solving techniques.
-- 🎯 Prepare for quizzes, midterm exams, and final exams.
-- 💡 Develop analytical and logical reasoning skills.
+-  Organize lecture notes and course slides.
+-  Maintain assignments and solved problems.
+-  Understand fundamental Artificial Intelligence concepts.
+-  Learn search algorithms and intelligent problem-solving techniques.
+-  Prepare for quizzes, midterm exams, and final exams.
+-  Develop analytical and logical reasoning skills.
 
-## 📖 Topics Covered
+##  Topics Covered
 
 ### 1. Introduction to Artificial Intelligence
 - Definition and foundations of AI
@@ -63,36 +63,73 @@ This repository contains my **5th-semester BS Computer Science study materials**
 - Predicate logic
 - Inference and decision-making
 
-*Topics will be updated according to the actual course syllabus, lectures, and assignments.*
+##  After Midterm Topics
 
-## 📝 Repository Contents
+The following topics were covered during the second half of my 5th-semester Artificial Intelligence course. These materials include theoretical concepts, mathematical foundations, practical examples, and problem-solving techniques related to Probability, Machine Learning, and Deep Learning.
 
-- **Lecture Notes:** Lecture-wise notes and presentation slides.
-- **Assignments:** Assignment questions and solutions.
-- **Search Algorithms:** Algorithms, examples, and dry runs.
-- **Conceptual Questions:** Important definitions and explanations.
-- **Quiz Preparation:** Revision notes and practice questions.
-- **Practical Work:** AI-related programming exercises, where applicable.
+### 8. Probability in Artificial Intelligence
 
-## 🎓 Course Information
+- Introduction to Probability and its Role in AI
+- Applications of Probability in Artificial Intelligence
+- Basic Concepts of Probability
+- Types of Probability
+- Conditional Probability
+- Bayes' Theorem
+- Bayesian Networks
 
-| Detail | Information |
-|---|---|
-| Course | Artificial Intelligence |
-| Abbreviation | AI |
-| Semester | 5th Semester |
-| Degree | BS Computer Science |
-| University | University of Layyah |
+### 9. Machine Learning
 
-## 🚀 How to Use This Repository
+- Introduction, Meaning, and Definition of Machine Learning
+- Types of Machine Learning
+- Machine Learning Pipeline
+- Generalization and Data Splitting
+- Training, Validation, and Testing Datasets
+- Overfitting and Underfitting
+- Confusion Matrix
+- Classification
+- Regression
+- K-Nearest Neighbors (KNN)
+- Linear Regression
+- K-Means Clustering
+- Loss Functions
+- Overview of Gradient Descent
+- Learning Rate
+- Mean Squared Error (MSE)
+- Mean Absolute Error (MAE)
 
-1. Browse the folders to find the required topic.
-2. Study the lecture notes to understand the concepts.
-3. Practice search algorithms with step-by-step examples.
-4. Review assignments and solve practice problems.
-5. Use the revision materials to prepare for quizzes and examinations.
+### 10. Deep Learning
 
-## 🌱 My Learning Journey
+- Introduction and Definition of Deep Learning
+- Artificial Neural Networks (ANN)
+- Basics of Tensors
+- Weights and Biases
+- Activation Functions
+- Types of Activation Functions:
+  - Step Function
+  - Sigmoid
+  - Tanh
+  - Softmax
+  - ReLU (Rectified Linear Unit)
+- Introduction to Different Types of Neural Networks:
+  - Convolutional Neural Networks (CNN)
+  - Generative Adversarial Networks (GANs)
+  - Recurrent Neural Networks (RNN)
+  - Perceptron
+  - Transformers
+- Practical Example of Neural Networks
 
-This repository is part of my BS Computer Science learning journey. My goal is to build a strong foundation in Artificial Intelligence, understand intelligent search and decision-making algorithms, and explore how AI techniques solve real-world problems.
+---
+
+##  Learning Outcomes
+
+Through this course, I am developing an understanding of:
+
+- Fundamental concepts and techniques of Artificial Intelligence.
+- Search algorithms and intelligent problem-solving.
+- Probability and Bayesian reasoning in AI.
+- Machine Learning algorithms and model evaluation.
+- Neural networks and Deep Learning fundamentals.
+- Mathematical and analytical approaches to solving AI problems.
+
+**Thank you for visiting my repository!** 🚀
 
